@@ -1,0 +1,33 @@
+# Binaries and build outputs
+/bin/
+/fagadb
+/faga-cli
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Local database runtime data
+/data/
+*.wal
+*.sst
+
+# Private implementation phase roadmaps (intentionally untracked)
+docs/phases/
+
+# Go workspace and coverage
+go.work
+go.work.sum
+coverage.txt
+coverage.html
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
